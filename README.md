@@ -105,7 +105,7 @@ Master's degree in Networks & Information Systems. IEEE-published research on Io
 
 - Chapter Lead and Technical Mentor, **OWASP Algiers** (2023 – 2026): webinars and workshops
 - Active contributor, **Cloud Security Alliance Algiers** (2024 – 2026): cloud security awareness
-- [OWASP Algiers on YouTube](https://youtube.com/@OWASP.Algiers) · [My YouTube channel](https://youtube.com/@hichem.belguendouz)
+- [My YouTube channel](https://youtube.com/@hichem.belguendouz)
 
 ## Contact
 
